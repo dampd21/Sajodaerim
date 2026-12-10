@@ -1,11 +1,71 @@
 {
-  "generated_at": "2026-12-09T18:12:37.732774",
+  "generated_at": "2026-12-10T21:38:28.577740",
   "platform": "naver",
   "stores": [
     {
       "store_name": "역대짬뽕 본점",
       "place_id": "1542530224",
       "visitor_reviews": [
+        {
+          "type": "visitor",
+          "author": "쿠까미",
+          "content": "이사하는 날 먹는 짜장, 짬뽕이라 그런지 오늘 유독 더 맛있네요!!! 특히 짬뽕이 정말 맛있습니다 bbb",
+          "keywords": [
+            "점심에 방문",
+            "예약 없이 이용",
+            "데이트, 일상",
+            "연인・배우자",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "재료가 신선해요",
+            "메뉴 구성이 알차요",
+            "대화하기 좋아요",
+            "친절해요"
+          ],
+          "visit_date_raw": "12.10.목",
+          "visit_date": "2026-12-10",
+          "visit_info": [
+            "방문일\n12.10.목\n2026년 12월 10일 목요일",
+            "1번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -8,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "bbbd12a0f59bc563"
+        },
+        {
+          "type": "visitor",
+          "author": "진아4289",
+          "content": "두번째 방문입니다 너무 맛있어요 곧 또올듯",
+          "keywords": [
+            "데이트",
+            "점심에 방문",
+            "예약 없이 이용",
+            "연인・배우자",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "재료가 신선해요",
+            "양이 많아요"
+          ],
+          "visit_date_raw": "12.10.목",
+          "visit_date": "2026-12-10",
+          "visit_info": [
+            "방문일\n12.10.목\n2026년 12월 10일 목요일",
+            "1번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -8,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "1520213b3e6120ee"
+        },
         {
           "type": "visitor",
           "author": "hhbong",
@@ -64,6 +124,94 @@
           "sentiment_score": -6,
           "sentiment_method": "keyword_strong_positive",
           "id": "29f70ff170af3059"
+        },
+        {
+          "type": "visitor",
+          "author": "sudo111",
+          "content": "너무 맛있어요",
+          "keywords": [
+            "저녁에 방문",
+            "데이트",
+            "예약 없이 이용",
+            "연인・배우자",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "인테리어가 멋져요",
+            "친절해요"
+          ],
+          "visit_date_raw": "12.9.수",
+          "visit_date": "2026-12-09",
+          "visit_info": [
+            "방문일\n12.9.수\n2026년 12월 9일 수요일",
+            "1번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -8,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "e8d5d7ffaefcaafb"
+        },
+        {
+          "type": "visitor",
+          "author": "sun****",
+          "content": "반반메뉴도있어서 좋고 양도 많고 맛있어요~",
+          "keywords": [
+            "저녁에 방문",
+            "데이트",
+            "예약 없이 이용",
+            "연인・배우자",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "인테리어가 멋져요"
+          ],
+          "visit_date_raw": "12.9.수",
+          "visit_date": "2026-12-09",
+          "visit_info": [
+            "방문일\n12.9.수\n2026년 12월 9일 수요일",
+            "1번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -6,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "99f63fd94ad7fffd"
+        },
+        {
+          "type": "visitor",
+          "author": "12312312312312312",
+          "content": "너무 맛있습니다~",
+          "keywords": [
+            "저녁에 방문",
+            "연인・배우자",
+            "예약 없이 이용",
+            "일상",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "특별한 메뉴가 있어요",
+            "잡내가 적어요",
+            "양이 많아요",
+            "매장이 넓어요"
+          ],
+          "visit_date_raw": "12.9.수",
+          "visit_date": "2026-12-09",
+          "visit_info": [
+            "방문일\n12.9.수\n2026년 12월 9일 수요일",
+            "1번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -8,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "d9361e0d4bd2d583"
         },
         {
           "type": "visitor",
@@ -29067,13 +29215,13 @@
           "id": "aeba9ec3acd3dcbc"
         }
       ],
-      "visitor_count": 961,
+      "visitor_count": 966,
       "blog_count": 87,
-      "meta_visitor_count": 5110,
-      "meta_blog_count": 455,
+      "meta_visitor_count": 5114,
+      "meta_blog_count": 454,
       "negative_count": 17,
       "ai_analyzed_count": 0,
-      "crawled_at": "2026-12-09T18:12:52.465560"
+      "crawled_at": "2026-12-10T21:38:40.802305"
     },
     {
       "store_name": "역대짬뽕 병점점",
@@ -29520,6 +29668,54 @@
         }
       ],
       "blog_reviews": [
+        {
+          "type": "blog",
+          "blog_url": "https://m.blog.naver.com/s2__carrot/224511559847",
+          "author": "하트당근",
+          "blog_name": "당근 한 스푼",
+          "title": "[병점/중식] 역대짬뽕 본점 솔직 후기",
+          "content": "병점역 근처 역대짬뽕 본점 다녀왔어요!! 저녁 7시쯤 도착했는데 매장이 넓어서 그런지 조용했어요 ㅎㅎ 이름에 '역대'가 붙은 만큼 짬뽕이 궁금해서 바로 가봤습니다 ㅋㅋ 역대짬뽕 본점 주소 경기 화성시 병점구 병점동로 96-13 영업시간 월·화 10:30 ~ 22:00 / 수~일 10:30 ~ 02:00 (라스트오더 마감 30분 전) 전화번호 031-232-7433 주차 매장 앞 전용 주차장 예약 가능 결제 경기지역화폐 · 디지털온누리상품권 편의 아기의자 · 파티션 좌석 (가족·단체 추천) 주문은 테이블마다 있는 태블릿으로 합니당 홀은 천장이 높고 테이블 간격도 넓어서 답답하지 않았어요 매장 앞에 전용 주차장이 있어서 차 가져가기도 편합니당 셀프코너에는 앞접시랑 나무젓가락, 가위, 앞치마까지 준비되어 있어요 단무지·양파·춘장도 셀프라 필요한 만큼 가져다 먹으면 됩니당 파티션으로 나뉜 자리도 있고 아기의자도 있어서 가족이나 단체로 오기 좋아 보였어요 결제는 디지털온누리상품권이랑 경기지역화폐 둘 다 된답니당!! 먼저 나온 차돌짬뽕+ 1단계예요 1단계인데도 적당히 달달한 맵기라 맛있게 매콤했어요 짜장+ 3단계입니당 3단계는 꽤 맵더라고요 ㅠ 저는 2단계가 맛있게 매콤할 것 같아요 짜장 메뉴가 진짜 '짜장' 하나뿐이라 처음엔 아쉬웠는데 막상 먹어보니 양념 양도 적당하고 촉촉해서 만족스러웠어요 면은 둘 다 쫄깃하고 굵지 않은 가는 넙적한 면이라 좋았어요 주문하고 면류는 5분 안에 나온 것 같아요. 기다린 느낌이 없었음 ㅋㅋ 찹쌀탕수육(소)도 같이 시켰는데 이것도 오래 안 기다렸어요 반죽에서 계피향이 살짝 나고 바삭해요 반죽이랑 고기 비율이 적당해서 알찬 느낌!! 한 점 단면을 보면 반죽이 두껍지 않고 고기가 실하게 들어있어요 평점 (5점 만점) 맛 ★★★☆☆ (3.0) (무난한 한 끼) 가성비 · 친절 ★★★☆☆ (3.0) (무난) 종합 ★★★☆☆ (3.0) (무난) 분위기 아기의자·파티션 있고 넓고 깔끔해서 가족·단체 모임하기 좋음 도움이 되셨다면 좋아요랑 댓글 부탁드려요 :) #역대짬뽕 #역대짬뽕본점 #병점맛집 #병점중국집 #병점짬뽕 #당근한스푼",
+          "write_date_raw": "26.12.10.목",
+          "write_date": "2026-12-10",
+          "images": [
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTE4%2FMDAxNzk2ODk4OTUzODc4.4f0vCewUhEDY-mcdN0vluSiqbMiorUSlzqUjy6tVnbwg.dHjWp5cArlBxxnSwHkOdoMgtHlUYp3ynYSVT10iwQaEg.JPEG%2F01-exterior.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfNjIg%2FMDAxNzk2ODk5NDgyMDE2.z4ax5LY-IeNa95wJ4YwX8aFfv7YENhH-0IBMVuIkr0Ig.QNJFDy_YHbjFMJoPUy-R_Skj38F2M3gpG-YuxQs9abwg.JPEG%2F02-tablet-menu.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTY5%2FMDAxNzk2ODk5NDkwMDUw.8rH2YLHfunyYdjTsT3psjsx4wtNC-VrUCSiji1lKgkcg._-oJibaPbp3HpYdKDY1QXyEyXae_9CxKIJ9_LaVTB70g.JPEG%2F03-order.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfNDQg%2FMDAxNzk2ODk5NTA2MDE5.LpQLtRRD9_EbgYhRIiIGw5gkvTO70kGYzTpFNzSaIEsg._QIJhs-qiRcDPHbjCxuIJSA3iXNhD8IrbckFcJv9BPsg.JPEG%2F04-hall.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTMw%2FMDAxNzk2ODk5NTQ1NzQ4.x8pltZMqhvbHF0L8f2KW9yllz-TVjPaF7HK1-OoiHSEg.ZBuxr7VAFLa5ApV1gUwwTTE06d__qbh6zSlkVSRI2CMg.JPEG%2F05-selfbar-dishes.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfNDYg%2FMDAxNzk2ODk5NTc4MjUy.4u-3lpPubXTevXlkYGgTIukr6Cb3CLyDHZ0eCiO5okwg.Z1BrMIuuoYooznWMejvHOAKJhxWe49KaUdlEdIiZah4g.JPEG%2F06-selfcorner-sign.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTgx%2FMDAxNzk2ODk5NTg2ODQx.A5FvCQEg8J9JXV8jcxWyShI3cFGoUT7Bqy5bkM2SYeYg.KQIqq9BJpPo7XUP_J9beG1zdTNkeyWuopzFK4LbSlyQg.JPEG%2F07-selfbar-trays.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTkz%2FMDAxNzk2ODk5NjE5ODY5.CkBpWdzQq77PCMNRULSZ1E3GX7Pccrxwxbzl1jVQdaAg.qS34sDbX1s3ANJ_3XTuhJgQf0JTHznxnI4opeJAXlVkg.JPEG%2F08-babychair-partition.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x480&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTY2%2FMDAxNzk2ODk5NjcxMTEx.cZxlLOryZ_PErRgprZs1b6lvYssGhTXhAJq1OCq_ERkg.aC3u5naVM34G2y0ghvNMm2mYxlCSCEmzySDceood7TEg.JPEG%2F09-chadol-jjambbong.jpg%23500x600",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMzAw%2FMDAxNzk2ODk5NzA5MzA3.D8qMpsnxotdCfNOGNahddShcb4vHLF5ryTqw0RJujnMg.Qpn7aurqccn9bMG4qJdUMbbAkcEWJsq55B03A3AFEL0g.JPEG%2F10-jjajang.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTE4%2FMDAxNzk2ODk4OTUzODc4.4f0vCewUhEDY-mcdN0vluSiqbMiorUSlzqUjy6tVnbwg.dHjWp5cArlBxxnSwHkOdoMgtHlUYp3ynYSVT10iwQaEg.JPEG%2F01-exterior.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfNjIg%2FMDAxNzk2ODk5NDgyMDE2.z4ax5LY-IeNa95wJ4YwX8aFfv7YENhH-0IBMVuIkr0Ig.QNJFDy_YHbjFMJoPUy-R_Skj38F2M3gpG-YuxQs9abwg.JPEG%2F02-tablet-menu.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTY5%2FMDAxNzk2ODk5NDkwMDUw.8rH2YLHfunyYdjTsT3psjsx4wtNC-VrUCSiji1lKgkcg._-oJibaPbp3HpYdKDY1QXyEyXae_9CxKIJ9_LaVTB70g.JPEG%2F03-order.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfNDQg%2FMDAxNzk2ODk5NTA2MDE5.LpQLtRRD9_EbgYhRIiIGw5gkvTO70kGYzTpFNzSaIEsg._QIJhs-qiRcDPHbjCxuIJSA3iXNhD8IrbckFcJv9BPsg.JPEG%2F04-hall.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTMw%2FMDAxNzk2ODk5NTQ1NzQ4.x8pltZMqhvbHF0L8f2KW9yllz-TVjPaF7HK1-OoiHSEg.ZBuxr7VAFLa5ApV1gUwwTTE06d__qbh6zSlkVSRI2CMg.JPEG%2F05-selfbar-dishes.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfNDYg%2FMDAxNzk2ODk5NTc4MjUy.4u-3lpPubXTevXlkYGgTIukr6Cb3CLyDHZ0eCiO5okwg.Z1BrMIuuoYooznWMejvHOAKJhxWe49KaUdlEdIiZah4g.JPEG%2F06-selfcorner-sign.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTgx%2FMDAxNzk2ODk5NTg2ODQx.A5FvCQEg8J9JXV8jcxWyShI3cFGoUT7Bqy5bkM2SYeYg.KQIqq9BJpPo7XUP_J9beG1zdTNkeyWuopzFK4LbSlyQg.JPEG%2F07-selfbar-trays.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTkz%2FMDAxNzk2ODk5NjE5ODY5.CkBpWdzQq77PCMNRULSZ1E3GX7Pccrxwxbzl1jVQdaAg.qS34sDbX1s3ANJ_3XTuhJgQf0JTHznxnI4opeJAXlVkg.JPEG%2F08-babychair-partition.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x480&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTY2%2FMDAxNzk2ODk5NjcxMTEx.cZxlLOryZ_PErRgprZs1b6lvYssGhTXhAJq1OCq_ERkg.aC3u5naVM34G2y0ghvNMm2mYxlCSCEmzySDceood7TEg.JPEG%2F09-chadol-jjambbong.jpg%23500x600",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMzAw%2FMDAxNzk2ODk5NzA5MzA3.D8qMpsnxotdCfNOGNahddShcb4vHLF5ryTqw0RJujnMg.Qpn7aurqccn9bMG4qJdUMbbAkcEWJsq55B03A3AFEL0g.JPEG%2F10-jjajang.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTE4%2FMDAxNzk2ODk4OTUzODc4.4f0vCewUhEDY-mcdN0vluSiqbMiorUSlzqUjy6tVnbwg.dHjWp5cArlBxxnSwHkOdoMgtHlUYp3ynYSVT10iwQaEg.JPEG%2F01-exterior.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfNjIg%2FMDAxNzk2ODk5NDgyMDE2.z4ax5LY-IeNa95wJ4YwX8aFfv7YENhH-0IBMVuIkr0Ig.QNJFDy_YHbjFMJoPUy-R_Skj38F2M3gpG-YuxQs9abwg.JPEG%2F02-tablet-menu.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTY5%2FMDAxNzk2ODk5NDkwMDUw.8rH2YLHfunyYdjTsT3psjsx4wtNC-VrUCSiji1lKgkcg._-oJibaPbp3HpYdKDY1QXyEyXae_9CxKIJ9_LaVTB70g.JPEG%2F03-order.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfNDQg%2FMDAxNzk2ODk5NTA2MDE5.LpQLtRRD9_EbgYhRIiIGw5gkvTO70kGYzTpFNzSaIEsg._QIJhs-qiRcDPHbjCxuIJSA3iXNhD8IrbckFcJv9BPsg.JPEG%2F04-hall.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTMw%2FMDAxNzk2ODk5NTQ1NzQ4.x8pltZMqhvbHF0L8f2KW9yllz-TVjPaF7HK1-OoiHSEg.ZBuxr7VAFLa5ApV1gUwwTTE06d__qbh6zSlkVSRI2CMg.JPEG%2F05-selfbar-dishes.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfNDYg%2FMDAxNzk2ODk5NTc4MjUy.4u-3lpPubXTevXlkYGgTIukr6Cb3CLyDHZ0eCiO5okwg.Z1BrMIuuoYooznWMejvHOAKJhxWe49KaUdlEdIiZah4g.JPEG%2F06-selfcorner-sign.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTgx%2FMDAxNzk2ODk5NTg2ODQx.A5FvCQEg8J9JXV8jcxWyShI3cFGoUT7Bqy5bkM2SYeYg.KQIqq9BJpPo7XUP_J9beG1zdTNkeyWuopzFK4LbSlyQg.JPEG%2F07-selfbar-trays.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTkz%2FMDAxNzk2ODk5NjE5ODY5.CkBpWdzQq77PCMNRULSZ1E3GX7Pccrxwxbzl1jVQdaAg.qS34sDbX1s3ANJ_3XTuhJgQf0JTHznxnI4opeJAXlVkg.JPEG%2F08-babychair-partition.jpg%23500x666",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x480&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMTY2%2FMDAxNzk2ODk5NjcxMTEx.cZxlLOryZ_PErRgprZs1b6lvYssGhTXhAJq1OCq_ERkg.aC3u5naVM34G2y0ghvNMm2mYxlCSCEmzySDceood7TEg.JPEG%2F09-chadol-jjambbong.jpg%23500x600",
+            "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=w1500_60_sharpen&size=480x600&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTBfMzAw%2FMDAxNzk2ODk5NzA5MzA3.D8qMpsnxotdCfNOGNahddShcb4vHLF5ryTqw0RJujnMg.Qpn7aurqccn9bMG4qJdUMbbAkcEWJsq55B03A3AFEL0g.JPEG%2F10-jjajang.jpg%23500x666"
+          ],
+          "tags": [],
+          "keywords": [],
+          "is_negative": false,
+          "sentiment_score": -7,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "1a22f8b47887ba5f"
+        },
         {
           "type": "blog",
           "blog_url": "https://m.blog.naver.com/phi5022/224329252561",
@@ -30643,17 +30839,77 @@
         }
       ],
       "visitor_count": 23,
-      "blog_count": 30,
+      "blog_count": 31,
       "meta_visitor_count": 713,
-      "meta_blog_count": 110,
+      "meta_blog_count": 111,
       "negative_count": 1,
       "ai_analyzed_count": 0,
-      "crawled_at": "2026-12-09T18:13:54.307034"
+      "crawled_at": "2026-12-10T21:39:36.720582"
     },
     {
       "store_name": "역대짬뽕 송파점",
       "place_id": "2066998075",
       "visitor_reviews": [
+        {
+          "type": "visitor",
+          "author": "크라운산도87",
+          "content": "짜장면, 짬뽕, 탕수육까지 푸짐하게 주문해서 둘이 함께 즐겼습니다. ❤️❤️❤️\n\n순두부가 들어간 짬뽕은 얼큰한 국물과 부드러운 순두부의 조화가 좋았고, 짜장면과 탕수육도 함께 곁들이기 좋았습니다.👍✨️✨️\n\n여러 메뉴를 골고루 맛볼 수 있어서 더욱 만족스러운 식사였습니다. 든든하게 중식이 먹고 싶을 때 다시 방문하고 싶은 곳입니다!🎶💕😊\n더보기",
+          "keywords": [
+            "저녁에 방문",
+            "데이트",
+            "예약 없이 이용",
+            "연인・배우자",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "양이 많아요",
+            "재료가 신선해요",
+            "특별한 메뉴가 있어요",
+            "메뉴 구성이 알차요"
+          ],
+          "visit_date_raw": "12.10.목",
+          "visit_date": "2026-12-10",
+          "visit_info": [
+            "방문일\n12.10.목\n2026년 12월 10일 목요일",
+            "1번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -9,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "299549478427465d"
+        },
+        {
+          "type": "visitor",
+          "author": "이뿌니338",
+          "content": "짬짜면이랑 굴짬뽕 시켜 먹었어요! 짬뽕땡겼는데 맛있게 잘 먹었어요🥰",
+          "keywords": [
+            "데이트",
+            "점심에 방문",
+            "예약 없이 이용",
+            "연인・배우자",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "혼밥하기 좋아요",
+            "매장이 넓어요"
+          ],
+          "visit_date_raw": "12.10.목",
+          "visit_date": "2026-12-10",
+          "visit_info": [
+            "방문일\n12.10.목\n2026년 12월 10일 목요일",
+            "1번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -6,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "c0b0040b45eb21c2"
+        },
         {
           "type": "visitor",
           "author": "nev****",
@@ -30714,6 +30970,33 @@
           "sentiment_score": -11,
           "sentiment_method": "keyword_strong_positive",
           "id": "925b1a6f72d320ae"
+        },
+        {
+          "type": "visitor",
+          "author": "윤뽕49",
+          "content": "맵콤하니 추운겨울날 딱이에요",
+          "keywords": [
+            "혼자",
+            "저녁에 방문",
+            "예약 없이 이용",
+            "일상",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요"
+          ],
+          "visit_date_raw": "12.9.수",
+          "visit_date": "2026-12-09",
+          "visit_info": [
+            "방문일\n12.9.수\n2026년 12월 9일 수요일",
+            "2번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -4,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "a2bb4ea110b11698"
         },
         {
           "type": "visitor",
@@ -67644,13 +67927,13 @@
           "id": "1be7c93f9f700846"
         }
       ],
-      "visitor_count": 1103,
+      "visitor_count": 1106,
       "blog_count": 165,
-      "meta_visitor_count": 1804,
+      "meta_visitor_count": 1806,
       "meta_blog_count": 265,
       "negative_count": 61,
       "ai_analyzed_count": 0,
-      "crawled_at": "2026-12-09T18:15:13.706567"
+      "crawled_at": "2026-12-10T21:40:34.009030"
     },
     {
       "store_name": "역대짬뽕 다산1호점",
@@ -67686,6 +67969,66 @@
           "sentiment_score": -6,
           "sentiment_method": "keyword_strong_positive",
           "id": "de41700ab06c9471"
+        },
+        {
+          "type": "visitor",
+          "author": "재진씨",
+          "content": "맛있게 잘 먹었어요~ 추천합니다",
+          "keywords": [
+            "저녁에 방문",
+            "데이트",
+            "예약 없이 이용",
+            "연인・배우자",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "인테리어가 멋져요",
+            "친절해요"
+          ],
+          "visit_date_raw": "12.9.수",
+          "visit_date": "2026-12-09",
+          "visit_info": [
+            "방문일\n12.9.수\n2026년 12월 9일 수요일",
+            "1번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -10,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "8852bce8bed4d1a7"
+        },
+        {
+          "type": "visitor",
+          "author": "ghy****",
+          "content": "너무 맛있어요 ㅎㅎ 운동왔다가 들어왔는데 맛집 발견이에요 다음에 또 올래요🩷🩷",
+          "keywords": [
+            "저녁에 방문",
+            "데이트",
+            "예약 없이 이용",
+            "연인・배우자",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "양이 많아요",
+            "메뉴 구성이 알차요",
+            "혼밥하기 좋아요",
+            "친절해요"
+          ],
+          "visit_date_raw": "12.9.수",
+          "visit_date": "2026-12-09",
+          "visit_info": [
+            "방문일\n12.9.수\n2026년 12월 9일 수요일",
+            "1번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -12,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "32376a9df14ae9e2"
         },
         {
           "type": "visitor",
@@ -82435,18 +82778,45 @@
           "id": "fe4bbccd950f3194"
         }
       ],
-      "visitor_count": 472,
+      "visitor_count": 474,
       "blog_count": 67,
-      "meta_visitor_count": 2090,
+      "meta_visitor_count": 2092,
       "meta_blog_count": 890,
       "negative_count": 13,
       "ai_analyzed_count": 0,
-      "crawled_at": "2026-12-09T18:16:12.657139"
+      "crawled_at": "2026-12-10T21:41:31.586928"
     },
     {
       "store_name": "역대짬뽕 화성반월점",
       "place_id": "1474983307",
       "visitor_reviews": [
+        {
+          "type": "visitor",
+          "author": "ha971142",
+          "content": "국물이 찐하고 맛있습니다!",
+          "keywords": [
+            "혼자",
+            "저녁에 방문",
+            "예약 없이 이용",
+            "일상",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요"
+          ],
+          "visit_date_raw": "12.10.목",
+          "visit_date": "2026-12-10",
+          "visit_info": [
+            "방문일\n12.10.목\n2026년 12월 10일 목요일",
+            "1번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -6,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "487be42b2973bad3"
+        },
         {
           "type": "visitor",
           "author": "soo****",
@@ -82504,6 +82874,37 @@
           "sentiment_score": -6,
           "sentiment_method": "keyword_strong_positive",
           "id": "61d5fbb3549bd1dc"
+        },
+        {
+          "type": "visitor",
+          "author": "sam****",
+          "content": "맛부터~~맵기까지 한그릇에 정성을 담아 만들어주셔서\n너무맛있게 먹었네요ㅎㅎ 동네 맛집 재방문 수시로올게요 ㅎㅎ 번창하세요",
+          "keywords": [
+            "혼자",
+            "저녁에 방문",
+            "예약 없이 이용",
+            "일상",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "재료가 신선해요",
+            "특별한 메뉴가 있어요",
+            "뷰가 좋아요",
+            "혼밥하기 좋아요"
+          ],
+          "visit_date_raw": "12.9.수",
+          "visit_date": "2026-12-09",
+          "visit_info": [
+            "방문일\n12.9.수\n2026년 12월 9일 수요일",
+            "3번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -6,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "563bfda0024978da"
         },
         {
           "type": "visitor",
@@ -88331,18 +88732,47 @@
           "id": "a08cbc6f1151f2e8"
         }
       ],
-      "visitor_count": 195,
+      "visitor_count": 197,
       "blog_count": 32,
-      "meta_visitor_count": 1318,
-      "meta_blog_count": 457,
+      "meta_visitor_count": 1320,
+      "meta_blog_count": 456,
       "negative_count": 0,
       "ai_analyzed_count": 0,
-      "crawled_at": "2026-12-09T18:17:13.366474"
+      "crawled_at": "2026-12-10T21:42:27.535255"
     },
     {
       "store_name": "역대짬뽕 오산시청점",
       "place_id": "1160136895",
       "visitor_reviews": [
+        {
+          "type": "visitor",
+          "author": "소망177",
+          "content": "비가 오는 날 따뜻한 짬뽕밥 추천합니다. 으슬으슬 몸살기가 있었는데 뜨끈하고 매콤하게 먹고 기운이 납니다",
+          "keywords": [
+            "혼자",
+            "점심에 방문",
+            "예약 없이 이용",
+            "일상",
+            "바로 입장"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "혼밥하기 좋아요",
+            "주차하기 편해요"
+          ],
+          "visit_date_raw": "12.10.목",
+          "visit_date": "2026-12-10",
+          "visit_info": [
+            "방문일\n12.10.목\n2026년 12월 10일 목요일",
+            "1번째 방문",
+            "인증 수단\n결제내역"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -6,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "b3edec8977add58c"
+        },
         {
           "type": "visitor",
           "author": "eun****",
@@ -94504,13 +94934,13 @@
           "id": "57badcdb59eeea18"
         }
       ],
-      "visitor_count": 176,
+      "visitor_count": 177,
       "blog_count": 46,
-      "meta_visitor_count": 1234,
+      "meta_visitor_count": 1235,
       "meta_blog_count": 280,
       "negative_count": 0,
       "ai_analyzed_count": 0,
-      "crawled_at": "2026-12-09T18:18:12.850270"
+      "crawled_at": "2026-12-10T21:43:22.844997"
     },
     {
       "store_name": "역대짬뽕 두정점",
@@ -94576,6 +95006,34 @@
           "sentiment_score": -13,
           "sentiment_method": "keyword_strong_positive",
           "id": "616ba961e45a1734"
+        },
+        {
+          "type": "visitor",
+          "author": "혀노1889",
+          "content": "처음 왔는데 맛있었습니다",
+          "keywords": [
+            "바로 입장",
+            "저녁에 방문",
+            "예약 없이 이용"
+          ],
+          "tags": [
+            "음식이 맛있어요",
+            "재료가 신선해요",
+            "양이 많아요",
+            "특별한 메뉴가 있어요"
+          ],
+          "visit_date_raw": "12.9.수",
+          "visit_date": "2026-12-09",
+          "visit_info": [
+            "방문일\n12.9.수\n2026년 12월 9일 수요일",
+            "1번째 방문",
+            "인증 수단\n영수증"
+          ],
+          "images": [],
+          "is_negative": false,
+          "sentiment_score": -10,
+          "sentiment_method": "keyword_strong_positive",
+          "id": "f7c7b4ce2750a0b1"
         },
         {
           "type": "visitor",
@@ -131513,13 +131971,13 @@
           "id": "25138a09e46bf5f9"
         }
       ],
-      "visitor_count": 1071,
+      "visitor_count": 1072,
       "blog_count": 274,
-      "meta_visitor_count": 2487,
+      "meta_visitor_count": 2488,
       "meta_blog_count": 642,
       "negative_count": 7,
       "ai_analyzed_count": 0,
-      "crawled_at": "2026-12-09T18:19:12.713207"
+      "crawled_at": "2026-12-10T21:44:18.119467"
     },
     {
       "store_name": "역대짬뽕 송탄점",
@@ -135366,7 +135824,7 @@
       "meta_blog_count": 48,
       "negative_count": 0,
       "ai_analyzed_count": 0,
-      "crawled_at": "2026-12-09T18:20:10.873390"
+      "crawled_at": "2026-12-10T21:45:14.034312"
     },
     {
       "store_name": "역대짬뽕 여수국동점",
@@ -135807,32 +136265,32 @@
       "meta_blog_count": 0,
       "negative_count": 0,
       "ai_analyzed_count": 0,
-      "crawled_at": "2026-12-09T18:21:27.714209"
+      "crawled_at": "2026-12-10T21:46:29.076199"
     }
   ],
   "summary": {
     "total_stores": 9,
-    "total_visitor_reviews": 4153,
-    "total_blog_reviews": 726,
-    "total_reviews": 4879,
+    "total_visitor_reviews": 4167,
+    "total_blog_reviews": 727,
+    "total_reviews": 4894,
     "total_negative": 99,
     "total_ai_analyzed": 0,
     "new_visitor_reviews": 14,
-    "new_blog_reviews": 0,
-    "meta_total_visitor": 15776,
-    "meta_total_blog": 3147
+    "new_blog_reviews": 1,
+    "meta_total_visitor": 15788,
+    "meta_total_blog": 3146
   },
   "stats": {
-    "today": 9,
-    "yesterday": 15,
-    "this_week": 133,
-    "last_week": 39,
-    "this_month": 237,
-    "last_month": 34,
+    "today": 7,
+    "yesterday": 17,
+    "this_week": 136,
+    "last_week": 49,
+    "this_month": 249,
+    "last_month": 32,
     "total_negative": 99,
     "total_ai_analyzed": 0,
-    "daily_change": -40.0,
-    "weekly_change": 241.0,
-    "monthly_change": 597.1
+    "daily_change": -58.8,
+    "weekly_change": 177.6,
+    "monthly_change": 678.1
   }
 }
